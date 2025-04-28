@@ -10,7 +10,7 @@ Welcome to the GA 6515 Pre Study Group wiki!
 2. [GA Notes](https://teapowered.dev/assets/ga-notes.pdf): a comprehensive note from year 2020.
 3. [Monzersaleh Notes](https://monzersaleh.github.io/GeorgiaTech/CS6515_GraduateAlgorithms.html): another note from spring 2023
 4. [Lowyx Notes](https://lowyx.com/posts/gt-ga-notes/): note from fall 2024
-5. [Unofficial FAS](https://github.com/solidcode79/Unofficial-CS6515-FAQ?tab=readme-ov-file)
+5. [Unofficial FAQ](https://github.com/solidcode79/Unofficial-CS6515-FAQ?tab=readme-ov-file)
 ## Others reference (bonus)
 ### Courses
 1. [MIT Open Courses](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/)
