@@ -9,10 +9,10 @@ only)
 5. **August 18 (Mon)**: First day of classes for Fall 2025
 6. **August 22 (Fri)**: Fall 2025 Phase II registration closes at 4:00 PM Eastern Time. Last day to register, make schedule changes, and/or drop without a W grade by 4:00 pm Eastern Time. No changes to/from audit mode permitted after the registration deadline.
 
-## Schedule
-Our (draft) schedule is set to follow the [public access course](https://edstem.org/us/courses/47529/lessons). It contains 29 chapters with 7 sections. Roughly, we need to finish 1 section every 2 week or 2 chapter a week.
+## (Draft) Schedule
+Our (draft) schedule is set to follow the [public access course](https://edstem.org/us/courses/47529/lessons). It contains 29 chapters with 7 sections. Roughly, we need to finish 1 section every 2 week or 2 chapter a week. 
 
-
+Below is a rough schedule and subject to change.
 | Week     | Date (From - To) | Chapters   |
 |----------|------------------|------------|
 | Week 1   | 04/27 - 05/03    | DP1        |
@@ -31,3 +31,10 @@ Our (draft) schedule is set to follow the [public access course](https://edstem.
 | Week 14  | 07/27 - 08/02    | NP2 & NP3  |
 | Week 15  | 08/03 - 08/09    | NP4 & NP5  |
 
+We will follow these materials.
+1. [Course recording](https://edstem.org/us/courses/47529/lessons)
+2. [GA Notes](https://teapowered.dev/assets/ga-notes.pdf)
+3. [Textbook/DPV](https://www.amazon.com/Algorithms-Sanjoy-Dasgupta/dp/0073523402)
+
+## (Draft) Meetup
+I planned to have a regular meetup every week or every other week. The schedule is not set and the format is not set. Therefore, it is open to suggestion.
